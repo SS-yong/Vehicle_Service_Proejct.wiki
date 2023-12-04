@@ -8,4 +8,4 @@
   + 문서
     + [테이블 정의서](https://github.com/SS-yong/Vehicle_Service_Proejct/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%A0%95%EC%9D%98%EC%84%9C)
     + [Data Dictionary](https://github.com/SS-yong/Vehicle_Service_Proejct/wiki/Data-Dictionary)
-    + [Trigger & Procedure]
+    + [Trigger & Procedure](https://github.com/SS-yong/Vehicle_Service_Proejct/wiki/Trigger-&-Procedure)
