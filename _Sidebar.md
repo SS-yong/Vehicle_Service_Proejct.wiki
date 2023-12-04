@@ -7,4 +7,4 @@
   + [데모 시나리오](https://github.com/SS-yong/Vehicle_Service_Proejct/wiki/%EB%8D%B0%EB%AA%A8-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
   + 문서
     + [테이블 정의서](https://github.com/SS-yong/Vehicle_Service_Proejct/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%A0%95%EC%9D%98%EC%84%9C)
-    + [용어사전](https://github.com/SS-yong/Vehicle_Service_Proejct/wiki/%EC%9A%A9%EC%96%B4%EC%82%AC%EC%A0%84)
+    + [Data Dictionary](https://github.com/SS-yong/Vehicle_Service_Proejct/wiki/%EC%9A%A9%EC%96%B4%EC%82%AC%EC%A0%84)
