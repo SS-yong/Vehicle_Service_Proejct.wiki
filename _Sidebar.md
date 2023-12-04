@@ -2,6 +2,6 @@
   + [Business Rules(요구사항 명세서)](https://github.com/SS-yong/Vehicle_Service_Proejct/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD%EB%AA%85%EC%84%B8%EC%84%9C)
   + [Flow Chart(시스템 흐름도)](https://github.com/SS-yong/Vehicle_Service_Proejct/wiki/%EC%8B%9C%EC%8A%A4%ED%85%9C%ED%9D%90%EB%A6%84%EB%8F%84)
   + [UseCase Diagram(유스케이스 다이어그램)](https://github.com/SS-yong/Vehicle_Service_Proejct/wiki/%EC%9C%A0%EC%8A%A4%EC%BC%80%EC%9D%B4%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8)
-  + TO-BE Process
+  + [TO-BE Process](https://github.com/SS-yong/Vehicle_Service_Proejct/wiki/TO_BE-Process)
   + ERD
   + 데모 시나리오
