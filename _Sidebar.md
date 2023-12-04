@@ -5,3 +5,6 @@
   + [TO-BE Process](https://github.com/SS-yong/Vehicle_Service_Proejct/wiki/TO_BE-Process)
   + [ERD](https://github.com/SS-yong/Vehicle_Service_Proejct/wiki/ERD)
   + [데모 시나리오](https://github.com/SS-yong/Vehicle_Service_Proejct/wiki/%EB%8D%B0%EB%AA%A8-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
+  + 문서
+    + [테이블 기술서]
+    + [용어사전]
